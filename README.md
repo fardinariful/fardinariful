@@ -50,7 +50,6 @@ I specialize in crafting high-performance, scalable web applications that delive
 </div>
 
 ---
-## 📈 Contribution Pulse
 
 <div align="center">
 
