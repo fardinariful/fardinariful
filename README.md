@@ -51,15 +51,7 @@ I specialize in crafting high-performance, scalable web applications that delive
 
 ---
 
-## 📈 Contribution Pulse
 
-<div align="center">
-
-  <!-- GitHub Contribution Graph -->
-  <img
-    src="https://github-readme-activity-graph-two-pi.vercel.app/graph?username=fardinariful&theme=tokyo-night&hide_border=true"
-    alt="GitHub Contribution Graph"
-  />
 
   <br/><br/>
 
